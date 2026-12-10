@@ -12,4 +12,6 @@ postgresTag: "18.7-timescaledb-2.32.1-a10783ff8c5c1aef9373fb35223f758ba164000d"
 optionalApps: []
 
 # Overrides per application, over deploy/helm/values-local.yaml (same keys, e.g. autoscaling.minReplicas).
-services: {}
+services:
+  order:
+    autoscaling: {minReplicas: 2}
