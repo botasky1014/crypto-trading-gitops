@@ -29,6 +29,8 @@ spec:
   source:
     repoURL: {{ .repoURL }}
     targetRevision: {{ .version | quote }}
+    # An oci:// source needs a path; the Helm chart is at the root of the artifact.
+    path: .
     helm:
       releaseName: strimzi
   destination:
