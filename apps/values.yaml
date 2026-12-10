@@ -19,6 +19,11 @@ operators:
     version: 1.3.1
     namespace: ct-infra
     wave: -2
+    values:
+      # Chart default reserves its whole 384 Mi limit; measured 234 MiB (anon, P9-T06).
+      resources:
+        requests: {memory: 256Mi, cpu: 200m}
+        limits: {memory: 384Mi, cpu: 1000m}
   # Source: https://cert-manager.io/docs/installation/helm/ (charts.jetstack.io, v1.21.3 latest).
   - name: cert-manager
     repoURL: https://charts.jetstack.io
