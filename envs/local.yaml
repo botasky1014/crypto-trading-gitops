@@ -4,7 +4,7 @@ environment: local
 
 # Commit of the main repository that every chart and every image (tag = commit SHA) comes from. Set by CI after
 # it pushed the images of a commit of main (.github/workflows/ci.yml, job images); empty = nothing deployed yet.
-revision: "2b252330b88d9f778c8cc8a9f27276ab005824bc"
+revision: "08cecfc4739bf82eb311aa27a4fbb86ecc69803e"
 # Tag of ghcr.io/<owner>/crypto-trading/postgres; CI changes it only when deploy/postgres/VERSION changes.
 postgresTag: "18.7-timescaledb-2.32.1-a10783ff8c5c1aef9373fb35223f758ba164000d"
 
